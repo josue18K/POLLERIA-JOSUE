@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Pollería Josue</title>
+    <link rel="stylesheet" href="css/styles-premium.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+</head>
+<body>
+    <!-- Pantalla de Carga -->
+    <div id="loading-screen" class="loading-screen active">
+        <div class="loader-container">
+            <div class="loader"></div>
+            <h2 class="loader-text">Pollería Josue</h2>
+            <p class="loader-subtitle">21 años de sabor y tradición</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header sticky-header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z" fill="currentColor"></path>
+                </svg>
+                <span class="logo-text">Pollería Josue</span>
+            </a>
+
+            <nav class="nav-desktop">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="historia.html" class="nav-link">Historia</a>
+                <a href="por-que-elegirnos.html" class="nav-link">Por Qué Elegirnos</a>
+                <a href="menu.html" class="nav-link">Menú</a>
+                <a href="ofertas.html" class="nav-link">Ofertas</a>
+                <a href="reservaciones.html" class="nav-link btn-primary">Reservaciones</a>
+            </nav>
+
+            <button class="menu-toggle">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero">
+            <div class="hero-background" style="background-image: url('https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=1200&h=600&fit=crop')"></div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">Nuestra Carta</h1>
+                <h2 class="hero-subtitle">Sabores auténticos de la gastronomía peruana</h2>
+            </div>
+        </section>
+
+        <!-- Filtros de Categoría -->
+        <section class="menu-filters">
+            <div class="container">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="pollos">Pollos</button>
+                    <button class="filter-btn" data-filter="acompanios">Acompañamientos</button>
+                    <button class="filter-btn" data-filter="bebidas">Bebidas</button>
+                    <button class="filter-btn" data-filter="postres">Postres</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menú de Productos -->
+        <section class="menu-section">
+            <div class="container">
+                <!-- Categoría: POLLOS -->
+                <h2 class="category-title" data-category="pollos">🔥 Pollos a la Brasa</h2>
+                <div class="menu-grid" data-category="pollos">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=400&h=300&fit=crop" alt="Pollo a la Brasa Clásico">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Pollo a la Brasa Clásico</h3>
+                            <p class="menu-description">1/4 de pollo jugoso y dorado, acompañado de papas fritas crocantes y ensalada fresca.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 15.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="1/2 Pollo a la Brasa">
+                        </div>
+                        <div class="menu-content">
+                            <h3>1/2 Pollo a la Brasa</h3>
+                            <p class="menu-description">Mitad de pollo con papas fritas, ensalada y salsa criolla. Perfecto para dos personas.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 28.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1633360714825-365e1f93d6c6?w=400&h=300&fit=crop" alt="Pollo Entero Familiar">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Pollo Entero Familiar</h3>
+                            <p class="menu-description">El pollo completo perfecto para compartir, con porción familiar de papas y ensalada.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 55.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=400&h=300&fit=crop" alt="Pollo BBQ">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Pollo BBQ Premium</h3>
+                            <p class="menu-description">1/4 de pollo con salsa BBQ ahumada, papas rústicas y ensalada especial.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 18.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría: ACOMPAÑAMIENTOS -->
+                <h2 class="category-title" data-category="acompanios">🥗 Acompañamientos</h2>
+                <div class="menu-grid" data-category="acompanios">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1599599810694-b5ac4dd93b61?w=400&h=300&fit=crop" alt="Papas Fritas">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Papas Fritas Crocantes</h3>
+                            <p class="menu-description">Porción abundante de papas fritas crocantes y doradas al punto.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 5.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=300&fit=crop" alt="Papa a la Huancaína">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Papa a la Huancaína</h3>
+                            <p class="menu-description">Papas boliches cubiertas con salsa a la huancaína y aderezos frescos.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 7.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=400&h=300&fit=crop" alt="Ensalada Fresca">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Ensalada Fresca del Día</h3>
+                            <p class="menu-description">Mezcla de lechugas, tomates, cebolla y aderezos frescos.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 6.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1609861198850-e066e39c0dd8?w=400&h=300&fit=crop" alt="Anticuchos">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Anticuchos de Corazón</h3>
+                            <p class="menu-description">Tiernos trozos de corazón de res a la parrilla con salsa especial.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 18.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría: BEBIDAS -->
+                <h2 class="category-title" data-category="bebidas">🥤 Bebidas</h2>
+                <div class="menu-grid" data-category="bebidas">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1554866585-d7cdc1ed3dfa?w=400&h=300&fit=crop" alt="Gaseosas">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Gaseosas</h3>
+                            <p class="menu-description">Coca-Cola, Fanta, Sprite - Botellas de 250ml y 500ml</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 2.50 - 4.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1585236341710-4913d3a3a48f?w=400&h=300&fit=crop" alt="Agua Fresca">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Agua Fresca</h3>
+                            <p class="menu-description">Agua natural fría o con hielo - 500ml</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 1.50</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400&h=300&fit=crop" alt="Jugo Natural">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Jugo Natural</h3>
+                            <p class="menu-description">Naranja, limón o maracuyá - Recién preparado</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 4.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&h=300&fit=crop" alt="Cerveza">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Cerveza Artesanal</h3>
+                            <p class="menu-description">Selección de cervezas locales e importadas - 355ml</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 6.00 - 8.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Categoría: POSTRES -->
+                <h2 class="category-title" data-category="postres">🍰 Postres</h2>
+                <div class="menu-grid" data-category="postres">
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Suspiro a la Limeña">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Suspiro a la Limeña</h3>
+                            <p class="menu-description">Dulce de leche peruano con merengue. Clásico peruano irresistible.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 5.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Flan Casero">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Flan Casero</h3>
+                            <p class="menu-description">Flan cremoso con salsa de caramelo casero. Elaborado diariamente.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 4.50</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Helado Artesanal">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Helado Artesanal</h3>
+                            <p class="menu-description">Sabores variados: Vainilla, Chocolate, Fresa, Maracuyá</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 3.50</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="menu-card">
+                        <div class="menu-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Torta de Chocolate">
+                        </div>
+                        <div class="menu-content">
+                            <h3>Torta de Chocolate</h3>
+                            <p class="menu-description">Porción generosa de torta de chocolate con frutos rojos.</p>
+                            <div class="menu-footer">
+                                <span class="price">S/ 6.00</span>
+                                <button class="btn-add">Agregar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section">
+            <div class="container cta-content">
+                <h2>¿Ya Has Elegido?</h2>
+                <p>Haz tu pedido o reserva ahora</p>
+                <a href="reservaciones.html" class="btn btn-white">Reservar Ahora</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Pollería Josue</h3>
+                <p>21 años de tradición y sabor, llevando a tu mesa el mejor pollo a la brasa de Ayacucho.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="historia.html">Historia</a></li>
+                    <li><a href="menu.html">Menú</a></li>
+                    <li><a href="ofertas.html">Ofertas</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <ul>
+                    <li>📍 Av. Los Libertadores 123, Pausa, Ayacucho</li>
+                    <li>📱 (01) 987 654 321</li>
+                    <li>⏰ Lunes - Domingo: 11:00 AM - 11:00 PM</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Pollería Josue. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/utils.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/navegacion.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
